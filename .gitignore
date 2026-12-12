@@ -1,0 +1,19 @@
+# Xcode / SwiftPM
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/xcode/
+.swiftpm/playgrounds/
+
+# macOS
+.DS_Store
+
+# Secrets: real AI server settings never go to the repo
+PrivateServer/Config.local.php
+*.env
+.env*
+
+# Course files and personal notes (not part of the submission)
+*.pptx
+_defense-prep.md
